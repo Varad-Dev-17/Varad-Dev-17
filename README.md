@@ -1,29 +1,45 @@
-<h2> Hi, I'm Varad Mule! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></h2>
+# Hi, I'm Varad Mule! 👋
 
-<p><em>
-Java Developer Intern at <b>Cybaem Tech</b> <img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="25"><br>
-Passionate about Backend Development and building real-world applications 🚀<br>
-Always exploring new technologies and improving development skills 🌱
-</em></p>
+💻 Java Developer Intern at Cybaem Tech 🌟
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-varadmule17-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varadmule17/)
-[![GitHub Varad](https://img.shields.io/github/followers/Varad-Dev-17?label=follow&style=social)](https://github.com/Varad-Dev-17)
+🚀 Passionate about Full Stack Development and building real-world applications
+
+🌱 Always exploring new technologies and improving development skills
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-varadmule17-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/varadmule17)
+[![GitHub](https://img.shields.io/badge/GitHub-Varad--Dev--17-black?style=for-the-badge&logo=github)](https://github.com/Varad-Dev-17)
 
 ---
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="80"> A little more about me...
+## ✨ A little more about me...
 
-✨ I enjoy building backend applications and solving real-world problems through code.  
-💡 Interested in software engineering, web development and modern technologies.  
-🚀 Currently working on improving my development skills and creating impactful projects.  
-☕ Coffee + Code = My daily routine.
+```javascript
+const varad = {
+  role: "Java Developer Intern",
+  company: "Cybaem Tech",
 
-<br>
+  code: ["Java", "JavaScript", "HTML", "CSS", "SQL"],
 
-<div align="center">
-  <img src="./image.jpg" width="700"/>
-</div>
+  tools: ["Spring Boot", "React", "Node.js", "Express.js", "Git", "GitHub"],
 
-<br>
+  interests: [
+    "Full Stack Development",
+    "Backend Development",
+    "Software Engineering",
+    "Problem Solving",
+    "Web Development"
+  ],
 
-<em><b>I enjoy connecting with developers and learning from different people</b> so if you want to say <b>hi, feel free to connect with me!</b> 😊</em>
+  currentFocus: "Building projects and improving development skills 🚀",
+
+  funFact: "I learn best by building real-world projects 🚀"
+};
+```
+
+---
+
+<p align="center">
+  <img src="image.jpg" alt="Developer Coding" width="700"/>
+</p>
+
+💞 I enjoy connecting with developers and learning from different people — so if you want to say **hi**, feel free to connect with me 😊
