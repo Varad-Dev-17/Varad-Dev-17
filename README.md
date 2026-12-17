@@ -1,6 +1,6 @@
 # Hi, I'm Varad Mule! 👋
 
-💻 Full Stack Developer Intern at Cybaem Tech 🌟
+💻 Full Stack Developer at Cybaem Tech Pvt Ltd 🌟
 
 🚀 Passionate about Full Stack Development and building real-world applications
 
@@ -15,8 +15,8 @@
 
 ```javascript
 const varad = {
-  role: "Full Stack Developer Intern",
-  company: "Cybaem Tech",
+  role: "Full Stack Developer",
+  company: "Cybaem Tech Pvt Ltd",
 
   code: ["Java", "JavaScript", "HTML", "CSS", "SQL"],
 
